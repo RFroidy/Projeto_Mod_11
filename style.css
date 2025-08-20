@@ -160,9 +160,9 @@ button:hover {
         padding: 1rem;
     }
 
-    h1 {
-        font-size: 2rem;
-    }
+        h1 {
+            font-size: 2rem;
+        }
 }
 
 @media screen and (min-width: 641px) and (max-width: 1023px) {
@@ -187,3 +187,4 @@ button:hover {
     h1 {
         font-size: 2rem;
     }
+}
